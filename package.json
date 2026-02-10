@@ -1,0 +1,27 @@
+{
+  "name": "bird-x-cli",
+  "version": "1.0.0",
+  "description": "Documentation backup for Bird - Fast X CLI by @steipete",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"No tests - documentation only\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/davidkimai/bird"
+  },
+  "keywords": [
+    "twitter",
+    "x",
+    "cli",
+    "tweet",
+    "social-media",
+    "graph-api"
+  ],
+  "author": "@steipete (original)",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/davidkimai/bird/issues"
+  },
+  "homepage": "https://github.com/davidkimai/bird#readme"
+}
